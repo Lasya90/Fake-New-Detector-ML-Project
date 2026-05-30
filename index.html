@@ -1,0 +1,63 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Fake News Detector AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="main-container">
+
+        <div class="left-section">
+
+            <h1>
+                Fake News Detector
+            </h1>
+
+            <p>
+                Detect whether the news is REAL or FAKE using AI & Machine Learning.
+            </p>
+
+            <textarea 
+                id="newsText"
+                placeholder="Paste your news article here..."
+            ></textarea>
+
+            <button onclick="predictNews()">
+                Analyze News
+            </button>
+
+            <div id="result"></div>
+            <p class="note">
+    ⚠ Predictions are AI-generated and may not always reflect factual accuracy.
+</p>
+
+        </div>
+
+        <div class="right-section">
+
+            <img 
+                src="https://cdn-icons-png.flaticon.com/512/2965/2965879.png"
+                alt="AI"
+            >
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
